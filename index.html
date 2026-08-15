@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonbon — Sambal Kering Tabur Bubuk Pedas</title>
+    <meta name="description" content="Kenalan dengan Bonbon, sambal kering tabur praktis untuk menambah sensasi pedas pada makanan favoritmu. Tinggal tabur, langsung pedas!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        bonbon: {
+                            red: '#E63946', // Primary - Energetic, Spicy
+                            darkred: '#D62828',
+                            orange: '#F77F00', // Secondary - Appetizing
+                            yellow: '#FCBF49',
+                            cream: '#FFF9F0', // Background - Warm, approachable
+                            dark: '#1D1A1A'   // Text
+                        }
+                    },
+                    fontFamily: {
+                        jakarta: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'bold': '4px 4px 0px 0px rgba(29, 26, 26, 1)',
+                        'bold-hover': '2px 2px 0px 0px rgba(29, 26, 26, 1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Hide scrollbar for clean horizontal scrolling in showcase */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-bonbon-cream text-bonbon-dark font-inter antialiased overflow-x-hidden selection:bg-bonbon-yellow selection:text-bonbon-dark">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-bonbon-cream/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-jakarta font-extrabold text-2xl text-bonbon-red tracking-tighter">BONBON.</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#benefits" class="text-sm font-medium text-gray-600 hover:text-bonbon-red transition">Keunggulan</a>
+                    <a href="#how-to" class="text-sm font-medium text-gray-600 hover:text-bonbon-red transition">Cara Pakai</a>
+                    <a href="#faq" class="text-sm font-medium text-gray-600 hover:text-bonbon-red transition">FAQ</a>
+                    <a href="#order" class="bg-bonbon-red hover:bg-bonbon-darkred text-white font-jakarta font-bold py-2 px-6 rounded-full transition transform hover:scale-105 shadow-md">
+                        Pesan Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (10.1) -->
+    <section class="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="text-center md:text-left order-2 md:order-1">
+                    <div class="inline-flex items-center px-3 py-1 rounded-full bg-bonbon-yellow/20 text-bonbon-orange font-semibold text-sm mb-6">
+                        <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                        Awas Pedas!
+                    </div>
+                    <h1 class="font-jakarta text-5xl md:text-6xl font-extrabold leading-tight tracking-tight mb-6 text-bonbon-dark">
+                        Mau Makananmu Makin <span class="text-bonbon-red">Pedas?</span><br> Taburin Bonbon.
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-lg mx-auto md:mx-0">
+                        Sambal kering tabur praktis untuk menambah sensasi pedas pada makanan favoritmu. Nggak perlu ngulek, tinggal tabur!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#order" class="bg-bonbon-red text-white font-jakarta font-bold text-lg py-4 px-8 rounded-full shadow-bold hover:shadow-bold-hover hover:translate-y-1 hover:translate-x-1 transition-all text-center">
+                            Pesan Bonbon Sekarang
+                        </a>
+                        <a href="#problem" class="bg-white border-2 border-gray-200 text-bonbon-dark font-jakarta font-bold text-lg py-4 px-8 rounded-full hover:border-bonbon-orange transition-colors text-center">
+                            Kenalan Dulu ↓
+                        </a>
+                    </div>
+                    
+                    <!-- Dummy Rating -->
+                    <div class="mt-8 flex items-center justify-center md:justify-start gap-2">
+                        <div class="flex text-bonbon-yellow">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <span class="text-sm font-medium text-gray-600">Ribuan orang sudah mencoba! (Dummy)</span>
+                    </div>
+                </div>
+
+                <!-- Product Image Mockup -->
+                <div class="order-1 md:order-2 relative">
+                    <!-- Background blobs for visual interest -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-bonbon-yellow/30 rounded-full blur-3xl -z-10"></div>
+                    
+                    <div class="relative w-full max-w-md mx-auto aspect-square bg-gradient-to-br from-bonbon-red to-bonbon-orange rounded-[3rem] shadow-2xl overflow-hidden flex items-center justify-center transform rotate-2 hover:rotate-0 transition-transform duration-500 border-8 border-white">
+                        <!-- Placeholder for actual product image -->
+                        <div class="text-center p-8">
+                            <span class="block text-white/50 font-jakarta font-bold text-xl mb-4">PLACEHOLDER KEMASAN</span>
+                            <h2 class="font-jakarta font-black text-6xl text-white tracking-tighter shadow-sm">BONBON</h2>
+                            <p class="text-white/90 font-medium mt-2">Sambal Tabur Pedas</p>
+                        </div>
+                        
+                        <!-- Floating chili illustrations (CSS drawn) -->
+                        <div class="absolute top-8 right-8 w-8 h-12 bg-red-800 rounded-b-full rounded-tl-full transform rotate-45 opacity-50 blur-[2px]"></div>
+                        <div class="absolute bottom-12 left-8 w-6 h-10 bg-red-900 rounded-b-full rounded-tl-full transform -rotate-12 opacity-40 blur-[1px]"></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem / Relatable Situation (10.2) -->
+    <section id="problem" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="font-jakarta text-3xl md:text-4xl font-bold mb-6">
+                Kadang makanan favorit sudah enak, <br class="hidden md:block">
+                tapi rasanya masih <span class="text-gray-400 line-through">kurang "nendang"</span>.
+            </h2>
+            <p class="text-xl text-gray-600 mb-8">
+                Ingin tambah pedas tanpa repot harus bikin sambal dari awal, ngulek, atau potong cabe?
+            </p>
+            <a href="#intro" class="inline-flex items-center text-bonbon-red font-bold hover:text-bonbon-darkred transition-colors text-lg">
+                Solusinya ada di sini 
+                <svg class="w-5 h-5 ml-2 mt-1 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Introducing Bonbon (10.3) -->
+    <section id="intro" class="py-20 bg-bonbon-red text-white overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Image Side -->
+                <div class="relative">
+                    <div class="aspect-[4/3] bg-bonbon-darkred rounded-3xl overflow-hidden shadow-xl flex items-center justify-center border-4 border-white/20">
+                        <span class="font-jakarta font-bold text-2xl text-white/50 text-center px-4">
+                            [FOTO TEKSTUR BUBUK BONBON CLOSE UP]
+                        </span>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-bonbon-yellow rounded-full z-0 flex items-center justify-center animate-[spin_10s_linear_infinite]">
+                        <svg class="w-16 h-16 text-bonbon-red" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    </div>
+                </div>
+
+                <!-- Text Side -->
+                <div class="relative z-10">
+                    <h2 class="font-jakarta text-4xl md:text-5xl font-extrabold mb-6">Kenalan dengan Bonbon</h2>
+                    <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed">
+                        Bonbon adalah sambal kering tabur berbentuk bubuk pedas yang dirancang khusus untuk menemani setiap suapan makanan favoritmu. Pedasnya pas, gurihnya mantap!
+                    </p>
+                    
+                    <!-- Specs (Dummy Data) -->
+                    <div class="bg-white/10 rounded-2xl p-6 backdrop-blur-sm border border-white/20">
+                        <h3 class="font-jakarta font-bold text-xl mb-4 border-b border-white/20 pb-2">Informasi Produk (Asumsi)</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="bg-bonbon-yellow text-bonbon-dark p-1 rounded mr-3 mt-0.5"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg></span>
+                                <div>
+                                    <span class="font-bold block">Berat Bersih:</span>
+                                    <span class="text-white/80">Belum Dikonfirmasi (Misal: 50gr)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-bonbon-yellow text-bonbon-dark p-1 rounded mr-3 mt-0.5"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"></path></svg></span>
+                                <div>
+                                    <span class="font-bold block">Varian:</span>
+                                    <span class="text-white/80">Original Pedas (Belum Dikonfirmasi)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-bonbon-yellow text-bonbon-dark p-1 rounded mr-3 mt-0.5"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path></svg></span>
+                                <div>
+                                    <span class="font-bold block">Level Pedas:</span>
+                                    <span class="text-white/80">Menengah ke Atas (Belum Dikonfirmasi)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits (10.4) -->
+    <section id="benefits" class="py-20 bg-bonbon-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-jakarta text-4xl font-extrabold mb-4">Tinggal Tabur, Langsung Pedas</h2>
+            <p class="text-lg text-gray-600 mb-16 max-w-2xl mx-auto">Tiga alasan kenapa Bonbon wajib ada di meja makan atau tas kamu setiap saat.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-bonbon-red/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-bonbon-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-jakarta text-2xl font-bold mb-3">Sangat Praktis</h3>
+                    <p class="text-gray-600">Nggak perlu repot bikin sambal. Tinggal buka kemasan, taburkan sesuai selera, dan makananmu siap dinikmati.</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-bonbon-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-bonbon-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h3 class="font-jakarta text-2xl font-bold mb-3">Super Serbaguna</h3>
+                    <p class="text-gray-600">Cocok untuk berbagai jenis makanan. Mulai dari mie instan, nasi goreng, bakso, gorengan, sampai camilan ringan.</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="w-16 h-16 bg-bonbon-yellow/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-bonbon-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                    </div>
+                    <h3 class="font-jakarta text-2xl font-bold mb-3">Pedas Sesuai Selera</h3>
+                    <p class="text-gray-600">Kamu yang pegang kendali. Ingin pedas tipis-tipis atau pedas gila? Atur sendiri jumlah taburan Bonbon di piringmu.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12">
+                 <a href="#order" class="inline-block bg-bonbon-red text-white font-jakarta font-bold text-lg py-4 px-10 rounded-full shadow-bold hover:shadow-bold-hover hover:translate-y-1 hover:translate-x-1 transition-all">
+                    Cobain Bonbon Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase (10.5) -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-jakarta text-3xl font-bold mb-10 text-center">Goda Selera dengan Bonbon</h2>
+            
+            <!-- Horizontal scrolling on mobile, grid on desktop -->
+            <div class="flex overflow-x-auto hide-scrollbar gap-6 pb-8 snap-x md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-8 md:overflow-visible">
+                
+                <!-- Image 1 -->
+                <div class="snap-center shrink-0 w-72 md:w-auto relative group rounded-2xl overflow-hidden bg-gray-100 aspect-[4/5] flex items-center justify-center border border-gray-200">
+                    <span class="text-gray-400 font-bold px-4 text-center">[FOTO KEMASAN DEPAN]</span>
+                    <div class="absolute inset-0 bg-black/50 flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white font-medium">Desain kemasan praktis dibawa ke mana saja.</p>
+                    </div>
+                </div>
+                
+                <!-- Image 2 -->
+                <div class="snap-center shrink-0 w-72 md:w-auto relative group rounded-2xl overflow-hidden bg-gray-100 aspect-[4/5] flex items-center justify-center border border-gray-200">
+                     <span class="text-gray-400 font-bold px-4 text-center">[FOTO KEMASAN BELAKANG/INFO]</span>
+                </div>
+                
+                <!-- Image 3 -->
+                <div class="snap-center shrink-0 w-72 md:w-auto relative group rounded-2xl overflow-hidden bg-gray-100 aspect-[4/5] flex items-center justify-center border border-gray-200">
+                     <span class="text-gray-400 font-bold px-4 text-center">[FOTO PRODUK DIBUKA]</span>
+                </div>
+                
+                <!-- Image 4 -->
+                <div class="snap-center shrink-0 w-72 md:w-auto relative group rounded-2xl overflow-hidden bg-orange-100 aspect-[4/5] flex items-center justify-center border border-orange-200 lg:col-span-2">
+                     <span class="text-orange-500 font-bold px-4 text-center text-xl">[FOTO BONBON DITABURKAN KE MAKANAN (MIE/BAKSO)]</span>
+                     <div class="absolute inset-0 bg-black/30 flex items-end p-6 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white font-bold text-lg">Cocok banget buat temen makan mie instan!</p>
+                    </div>
+                </div>
+                
+                <!-- Image 5 -->
+                <div class="snap-center shrink-0 w-72 md:w-auto relative group rounded-2xl overflow-hidden bg-gray-100 aspect-[4/5] flex items-center justify-center border border-gray-200">
+                     <span class="text-gray-400 font-bold px-4 text-center">[FOTO LIFESTYLE ORANG MAKAN]</span>
+                </div>
+                
+            </div>
+            
+            <div class="text-center mt-4 md:hidden">
+                <span class="text-sm text-gray-400 flex items-center justify-center">
+                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                    Geser untuk melihat foto
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use (10.6) -->
+    <section id="how-to" class="py-20 bg-bonbon-dark text-white relative overflow-hidden">
+        <!-- Decor -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-bonbon-red rounded-full opacity-10 blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-bonbon-orange rounded-full opacity-10 blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="font-jakarta text-4xl font-extrabold mb-16">Cara Menikmati Bonbon</h2>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 md:gap-4">
+                
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-20 h-20 rounded-full bg-gray-800 border-2 border-bonbon-yellow flex items-center justify-center mb-6 relative">
+                        <span class="font-jakarta font-bold text-3xl text-bonbon-yellow">01</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Pilih Makanan Favoritmu</h3>
+                    <p class="text-gray-400 text-sm">Siapkan mie, nasi, gorengan, atau apapun yang ingin kamu makan.</p>
+                </div>
+                
+                <!-- Arrow (Hidden on mobile, visible on desktop) -->
+                <div class="hidden md:block text-bonbon-red">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+                
+                <!-- Arrow (Visible on mobile, hidden on desktop) -->
+                <div class="block md:hidden text-bonbon-red py-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-20 h-20 rounded-full bg-gray-800 border-2 border-bonbon-orange flex items-center justify-center mb-6 relative">
+                        <span class="font-jakarta font-bold text-3xl text-bonbon-orange">02</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Taburkan Bonbon</h3>
+                    <p class="text-gray-400 text-sm">Buka kemasan, taburkan bubuk Bonbon sesuai tingkat kepedasan yang kamu mau.</p>
+                </div>
+
+                <!-- Arrow -->
+                <div class="hidden md:block text-bonbon-red">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+                <div class="block md:hidden text-bonbon-red py-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-20 h-20 rounded-full bg-bonbon-red border-2 border-bonbon-red flex items-center justify-center mb-6 shadow-[0_0_20px_rgba(230,57,70,0.5)]">
+                        <span class="font-jakarta font-bold text-3xl text-white">03</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Aduk dan Nikmati</h3>
+                    <p class="text-gray-400 text-sm">Aduk rata (jika perlu) dan rasakan sensasi pedas yang bikin nagih!</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof (10.7) - Dummy -->
+    <section class="py-20 bg-bonbon-cream border-t border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-jakarta text-3xl font-bold mb-2">Kata Mereka yang Sudah Nyoba</h2>
+            <p class="text-sm text-gray-500 mb-10">(Review Dummy - Harus diganti dengan review asli nanti)</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm text-left relative">
+                    <div class="text-bonbon-yellow mb-4 flex">
+                        ★★★★★
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Gila sih ini praktis banget. Biasanya males bikin sambel, sekarang tiap makan mie goreng wajib ditaburin Bonbon. Pedesnya nampol!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full mr-3"></div>
+                        <div>
+                            <p class="font-bold text-sm">Budi S.</p>
+                            <p class="text-xs text-gray-500">Mahasiswa</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm text-left relative">
+                    <div class="text-bonbon-yellow mb-4 flex">
+                        ★★★★★
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Bawa ini ke kantor penyelamat banget kalau kateringnya hambar. Kemasannya aman dan gampang dipakai. Repeat order pasti!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full mr-3"></div>
+                        <div>
+                            <p class="font-bold text-sm">Anita W.</p>
+                            <p class="text-xs text-gray-500">Karyawan Swasta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm text-left relative">
+                    <div class="text-bonbon-yellow mb-4 flex">
+                        ★★★★☆
+                    </div>
+                    <p class="text-gray-700 italic mb-4">"Teksturnya enak ada kres-kresnya dikit. Buat ditabur di atas telur ceplok anget mantap pol. Saran, bikin ukuran yang lebih gede min!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full mr-3"></div>
+                        <div>
+                            <p class="font-bold text-sm">Reza</p>
+                            <p class="text-xs text-gray-500">Pecinta Pedas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section (10.8) -->
+    <section id="order" class="py-24 bg-bonbon-yellow relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 text-center border-4 border-bonbon-dark relative transform hover:-translate-y-2 transition-transform duration-300">
+                
+                <!-- Badge -->
+                <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-bonbon-red text-white font-bold py-2 px-6 rounded-full shadow-lg border-2 border-white transform -rotate-3">
+                    PENERBANGAN PERDANA! (Dummy)
+                </div>
+
+                <h2 class="font-jakarta text-3xl md:text-5xl font-extrabold mb-4 text-bonbon-dark">
+                    Saatnya Tambahkan Bonbon ke Makanan Favoritmu
+                </h2>
+                
+                <div class="my-8 py-6 border-y-2 border-dashed border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Bonbon Sambal Kering Tabur</h3>
+                    <p class="text-gray-500 mb-4">Varian: Original Pedas | Berat: ?? gr</p>
+                    <div class="flex items-center justify-center gap-4">
+                        <span class="text-lg text-gray-400 line-through">Rp XX.XXX</span>
+                        <span class="text-5xl font-black text-bonbon-red">Rp XX.XXX</span>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-2">*Harga belum dikonfirmasi</p>
+                </div>
+
+                <p class="text-lg mb-8 text-gray-600">Klik tombol di bawah untuk memesan via WhatsApp. Admin kami siap melayani pesananmu!</p>
+                
+                <!-- Main Order Button -->
+                <a href="#" class="block w-full sm:w-auto inline-block bg-bonbon-red text-white font-jakarta font-bold text-2xl py-5 px-12 rounded-full shadow-bold hover:shadow-bold-hover hover:translate-y-1 hover:translate-x-1 transition-all">
+                    PESAN BONBON SEKARANG
+                </a>
+                
+                <p class="mt-4 text-sm text-gray-500 flex items-center justify-center">
+                    <svg class="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Stok Tersedia. Pengiriman ke seluruh Indonesia.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (10.9) -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-jakarta text-3xl font-bold mb-10 text-center">Pertanyaan yang Sering Diajukan</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left font-bold bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center focus:outline-none faq-btn">
+                        <span>Apakah Bonbon sangat pedas?</span>
+                        <svg class="w-5 h-5 transform transition-transform duration-300 chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="px-6 pb-4 pt-2 text-gray-600 hidden faq-content">
+                        Tingkat kepedasan Bonbon [Belum dikonfirmasi]. Namun, karena bentuknya tabur, kamu bisa menyesuaikan sendiri tingkat kepedasannya dengan menakar jumlah taburan sesuai selera.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left font-bold bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center focus:outline-none faq-btn">
+                        <span>Bonbon cocok untuk makanan apa saja?</span>
+                        <svg class="w-5 h-5 transform transition-transform duration-300 chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="px-6 pb-4 pt-2 text-gray-600 hidden faq-content">
+                        Sangat cocok untuk berbagai makanan hangat seperti mie instan, nasi goreng, bakso, soto, telur ceplok, hingga gorengan sebagai cocolan kering.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left font-bold bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center focus:outline-none faq-btn">
+                        <span>Berapa berat satu kemasan dan harganya?</span>
+                        <svg class="w-5 h-5 transform transition-transform duration-300 chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="px-6 pb-4 pt-2 text-gray-600 hidden faq-content">
+                        [Informasi ini masih berstatus belum dikonfirmasi. Mohon tunggu update resmi dari kami.]
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden faq-item">
+                    <button class="w-full px-6 py-4 text-left font-bold bg-gray-50 hover:bg-gray-100 transition flex justify-between items-center focus:outline-none faq-btn">
+                        <span>Bagaimana cara membelinya?</span>
+                        <svg class="w-5 h-5 transform transition-transform duration-300 chevron" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="px-6 pb-4 pt-2 text-gray-600 hidden faq-content">
+                        Kamu bisa langsung klik tombol "Pesan Bonbon Sekarang" di halaman ini. Kamu akan diarahkan ke WhatsApp admin kami untuk proses pemesanan dan pengiriman yang mudah.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA (10.10) -->
+    <section class="py-24 bg-bonbon-dark text-white text-center px-4">
+        <h2 class="font-jakarta text-4xl md:text-5xl font-extrabold mb-6">Kurang Pedas? <span class="text-bonbon-red">Taburin Bonbon.</span></h2>
+        <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">Tambahkan sensasi pedas ke makanan favoritmu sekarang juga. Jangan sampai kehabisan!</p>
+        <a href="#order" class="inline-block bg-bonbon-red hover:bg-white hover:text-bonbon-red text-white font-jakarta font-bold text-xl py-4 px-10 rounded-full transition-colors border-2 border-bonbon-red shadow-lg">
+            PESAN BONBON SEKARANG
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="mb-2 font-jakarta font-bold text-lg text-white">BONBON.</p>
+            <p>&copy; <script>document.write(new Date().getFullYear())</script> Bonbon. All rights reserved.</p>
+            <p class="text-xs mt-2 opacity-50">Disclaimer: Halaman ini adalah versi dummy. Informasi produk belum final.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA (P1 Requirement) -->
+    <!-- This will only show on small screens and stick to the bottom -->
+    <div id="sticky-cta" class="md:hidden fixed bottom-0 left-0 w-full p-4 bg-white border-t border-gray-200 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-50 transform translate-y-full transition-transform duration-300">
+        <a href="#order" class="block w-full bg-bonbon-red text-white text-center font-jakarta font-bold py-3 rounded-xl shadow-md active:scale-95 transition-transform">
+            PESAN SEKARANG
+        </a>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // FAQ Accordion Logic
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            
+            faqBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const chevron = btn.querySelector('.chevron');
+                    
+                    // Toggle current
+                    content.classList.toggle('hidden');
+                    chevron.classList.toggle('rotate-180');
+                    
+                    // Optional: Close others (accordion style)
+                    // faqBtns.forEach(otherBtn => {
+                    //     if (otherBtn !== btn) {
+                    //         otherBtn.nextElementSibling.classList.add('hidden');
+                    //         otherBtn.querySelector('.chevron').classList.remove('rotate-180');
+                    //     }
+                    // });
+                });
+            });
+
+            // Sticky Mobile CTA Logic
+            const stickyCta = document.getElementById('sticky-cta');
+            const heroSection = document.querySelector('section'); // The first section (Hero)
+            
+            // Function to handle scroll and show/hide sticky CTA
+            const handleScroll = () => {
+                // Get the bottom of the hero section
+                const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+                
+                // If we scrolled past the hero section, show the sticky CTA
+                if (window.scrollY > heroBottom - 100) {
+                    stickyCta.classList.remove('translate-y-full');
+                } else {
+                    stickyCta.classList.add('translate-y-full');
+                }
+            };
+
+            // Listen for scroll events
+            window.addEventListener('scroll', handleScroll);
+            
+            // Dummy Analytics Event tracking (P1)
+            const orderButtons = document.querySelectorAll('a[href="#order"]');
+            orderButtons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    console.log('Event Tracked: click_order_button');
+                    // In real production: dataLayer.push({'event': 'click_order_button'});
+                    // or gtag('event', 'click_order_button', {...});
+                });
+            });
+        });
+    </script>
+</body>
+</html>
